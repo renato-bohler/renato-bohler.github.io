@@ -1,10 +1,12 @@
+import { type FC } from 'react';
+
 import { ExperienceCard } from './ExperienceCard/ExperienceCard';
 import { experiences } from './experiences.const';
 import { ExperienceVectors } from './ExperienceVectors/ExperienceVectors';
 
 import styles from './Experience.module.css';
 
-export const Experience = () => (
+export const Experience: FC = () => (
   <section className={styles.section}>
     <ExperienceVectors />
 

@@ -1,4 +1,10 @@
-import { useCallback, useRef, useState, type UIEvent } from 'react';
+import {
+  useCallback,
+  useRef,
+  useState,
+  type FC,
+  type UIEvent,
+} from 'react';
 
 import classNames from 'classnames';
 import { VisuallyHidden } from 'reakit';
@@ -13,7 +19,7 @@ import { useMessages } from './ChatMessage/useMessages';
 
 import styles from './About.module.css';
 
-export const About = () => {
+export const About: FC = () => {
   const [messagesScrollPosition, setMessagesScrollPosition] =
     useState<
       | 'bottom'
