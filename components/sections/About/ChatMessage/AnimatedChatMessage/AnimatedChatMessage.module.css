@@ -2,8 +2,7 @@
   animation-timing-function: ease-in-out;
   animation-fill-mode: both;
   animation-timeline: --about-transition;
-
-  animation-range: entry 50% exit 15%;
+  animation-range: entry 100% exit 15%;
 }
 
 /* Container */
@@ -17,6 +16,7 @@
   position: relative;
 
   width: 100%;
+  height: 15em;
 
   animation-name: container;
 }
@@ -32,14 +32,11 @@
     top: 50%;
     left: 50%;
     transform: translate(-50%, -50%);
-
-    height: 15em;
-
     font-size: var(--font-size-start);
   }
 
-  75% {
-    height: 8em;
+  50% {
+    font-size: var(--font-size-start);
   }
 
   100% {
@@ -47,7 +44,7 @@
     left: 0%;
     transform: translate(0, -100%);
 
-    height: 4.25em;
+    /* height: 4.25em; */
 
     font-size: 1em;
   }
@@ -55,7 +52,7 @@
 
 /* Picture */
 .picture {
-  --translate-y-end: 0.5em;
+  --translate-y-end: 11.25em;
   --picture-dimension-end: 2.75em;
 
   composes: animatedScroll;
@@ -72,7 +69,7 @@
 
 @media screen and (width <= 42rem) {
   .picture {
-    --translate-y-end: 1.25em;
+    --translate-y-end: 12em;
     --picture-dimension-end: 1.75em;
   }
 }
@@ -86,7 +83,7 @@
   }
 
   80% {
-    transform: translate(-20%, -0.5em);
+    transform: translate(-20%, calc(var(--translate-y-end) * 0.7));
   }
 
   100% {
@@ -188,7 +185,7 @@
 
   80% {
     top: 0.2em;
-    transform: rotate(90deg) translate(-80%, -50%);
+    transform: rotate(90deg) translate(-50%, -50%);
   }
 
   100% {
